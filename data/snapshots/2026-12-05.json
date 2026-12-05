@@ -1,0 +1,247 @@
+{
+  "collected_at": "2026-12-05T00:55:52.969060+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "91,029",
+      "forks": "39,527",
+      "stars_today": "49 stars today",
+      "zh_description": "该项目主要用于：Bitcoin Core integration/staging tree =====================================",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-04T16:36:47Z"
+    },
+    {
+      "rank": 2,
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "17,190",
+      "forks": "1,198",
+      "stars_today": "231 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-04T22:46:20Z"
+    },
+    {
+      "rank": 3,
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": "20,413",
+      "forks": "2,954",
+      "stars_today": "297 stars today",
+      "zh_description": "该项目主要用于：<h1 align=\"center\">OpenWorker</h1>",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [],
+      "license": "MIT",
+      "pushed_at": "2026-12-04T06:07:15Z"
+    },
+    {
+      "rank": 4,
+      "owner": "Universidade-Livre",
+      "name": "ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Unknown",
+      "stars": "21,312",
+      "forks": "1,738",
+      "stars_today": "59 stars today",
+      "zh_description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "awesome-list",
+        "brasil",
+        "ciencia-da-computacao",
+        "computer-science",
+        "curriculo",
+        "cursos",
+        "hacktoberfest"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-05-20T23:56:38Z"
+    },
+    {
+      "rank": 5,
+      "owner": "ravindu644",
+      "name": "Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": "3,076",
+      "forks": "359",
+      "stars_today": "135 stars today",
+      "zh_description": "该项目主要用于：English | [简体中文](./Documentation/zh-CN/README.md)",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "android",
+        "containerization",
+        "docker",
+        "droidspaces",
+        "kernelsu",
+        "lxc",
+        "namespaces",
+        "rooting"
+      ],
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-04T09:21:24Z"
+    },
+    {
+      "rank": 6,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "7,187",
+      "forks": "1,449",
+      "stars_today": "28 stars today",
+      "zh_description": "该项目主要用于：[ ](README.md) [ ](READMEKO.md)",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-05T00:36:57Z"
+    },
+    {
+      "rank": 7,
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": "21,649",
+      "forks": "2,624",
+      "stars_today": "279 stars today",
+      "zh_description": "该项目主要用于：Official Cursor plugins for popular developer tools, frameworks, and SaaS products.",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "",
+      "pushed_at": "2026-12-05T00:36:25Z"
+    },
+    {
+      "rank": 8,
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": "60,601",
+      "forks": "4,904",
+      "stars_today": "158 stars today",
+      "zh_description": "该项目主要用于：[ ](https://npmjs.org/package/chrome-devtools-mcp)",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-03T15:55:33Z"
+    },
+    {
+      "rank": 9,
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": "125,108",
+      "forks": "23,922",
+      "stars_today": "215 stars today",
+      "zh_description": "该项目主要用于：<p align=\"center\"> <a href=\"https://tauric.ai/\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "agent",
+        "finance",
+        "llm",
+        "multiagent",
+        "trading"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-04T19:03:17Z"
+    }
+  ]
+}
