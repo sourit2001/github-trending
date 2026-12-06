@@ -1,0 +1,253 @@
+{
+  "collected_at": "2026-12-06T00:01:04.421289+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": "24,473",
+      "forks": "2,356",
+      "stars_today": "81 stars today",
+      "zh_description": "AI 应用或智能体相关项目，用来构建对话、自动执行任务或接入大语言模型能力。",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-05T11:41:35Z"
+    },
+    {
+      "rank": 2,
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "91,302",
+      "forks": "39,661",
+      "stars_today": "307 stars today",
+      "zh_description": "该项目主要用于：Bitcoin Core integration/staging tree =====================================",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-05T17:00:09Z"
+    },
+    {
+      "rank": 3,
+      "owner": "ggml-org",
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": "137,625",
+      "forks": "26,675",
+      "stars_today": "173 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "",
+      "key_features": [
+        "支持文字转语音配音",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "ggml"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-05T22:25:05Z"
+    },
+    {
+      "rank": 4,
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": "21,891",
+      "forks": "2,755",
+      "stars_today": "274 stars today",
+      "zh_description": "该项目主要用于：Official Cursor plugins for popular developer tools, frameworks, and SaaS products.",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "",
+      "pushed_at": "2026-12-05T22:25:54Z"
+    },
+    {
+      "rank": 5,
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "18,193",
+      "forks": "1,337",
+      "stars_today": "964 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-05T23:37:17Z"
+    },
+    {
+      "rank": 6,
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": "77,249",
+      "forks": "12,085",
+      "stars_today": "397 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "支持使用 API Key 调用",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [],
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-03T22:46:42Z"
+    },
+    {
+      "rank": 7,
+      "owner": "figma",
+      "name": "mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": "2,390",
+      "forks": "303",
+      "stars_today": "14 stars today",
+      "zh_description": "该项目主要用于：The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files.",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [],
+      "license": "",
+      "pushed_at": "2026-12-03T14:28:26Z"
+    },
+    {
+      "rank": 8,
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": "60,972",
+      "forks": "5,041",
+      "stars_today": "345 stars today",
+      "zh_description": "该项目主要用于：[ ](https://npmjs.org/package/chrome-devtools-mcp)",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-03T15:55:33Z"
+    },
+    {
+      "rank": 9,
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": "3,262",
+      "forks": "7,355",
+      "stars_today": "167 stars today",
+      "zh_description": "该项目主要用于：> Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API.",
+      "problem": "替代必须把数据交给第三方托管的服务，让应用和数据运行在自己的环境中。",
+      "key_features": [
+        "支持自行部署和掌控数据",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "crm",
+        "crm-template",
+        "mcp-server",
+        "nextjs",
+        "no-code",
+        "open-source-crm",
+        "sales-pipeline",
+        "self-hosted",
+        "shared-inbox",
+        "supabase",
+        "team-inbox",
+        "typescript",
+        "whatsapp",
+        "whatsapp-business-api",
+        "whatsapp-cloud-api",
+        "whatsapp-crm"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-04T13:25:11Z"
+    }
+  ]
+}
