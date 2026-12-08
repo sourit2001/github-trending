@@ -1,0 +1,266 @@
+{
+  "collected_at": "2026-12-08T06:05:08.574363+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": "9,202",
+      "forks": "868",
+      "stars_today": "1,293 stars today",
+      "zh_description": "该项目主要用于：An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one.",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "MIT",
+      "pushed_at": "2026-10-24T02:19:43Z"
+    },
+    {
+      "rank": 2,
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "92,126",
+      "forks": "39,886",
+      "stars_today": "573 stars today",
+      "zh_description": "该项目主要用于：Bitcoin Core integration/staging tree =====================================",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-07T20:34:08Z"
+    },
+    {
+      "rank": 3,
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "20,887",
+      "forks": "1,641",
+      "stars_today": "1,306 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-08T03:56:06Z"
+    },
+    {
+      "rank": 4,
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": "12,089",
+      "forks": "997",
+      "stars_today": "1,026 stars today",
+      "zh_description": "机器学习相关项目，覆盖模型、训练、数据处理或学习资料。",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-08T00:19:52Z"
+    },
+    {
+      "rank": 5,
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": "25,061",
+      "forks": "2,573",
+      "stars_today": "305 stars today",
+      "zh_description": "AI 应用或智能体相关项目，用来构建对话、自动执行任务或接入大语言模型能力。",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-08T04:38:41Z"
+    },
+    {
+      "rank": 6,
+      "owner": "lukasz-madon",
+      "name": "awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "language": "Unknown",
+      "stars": "54,627",
+      "forks": "5,307",
+      "stars_today": "1,780 stars today",
+      "zh_description": "该项目主要用于：A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecommuting) resources.",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "list"
+      ],
+      "license": "",
+      "pushed_at": "2026-09-21T15:00:51Z"
+    },
+    {
+      "rank": 7,
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": "61,866",
+      "forks": "5,227",
+      "stars_today": "432 stars today",
+      "zh_description": "该项目主要用于：[ ](https://npmjs.org/package/chrome-devtools-mcp)",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-07T16:16:41Z"
+    },
+    {
+      "rank": 8,
+      "owner": "tt-a1i",
+      "name": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": "105,747",
+      "forks": "7,316",
+      "stars_today": "712 stars today",
+      "zh_description": "将代码库或系统描述转换为可交互的系统地图：代理生成 Typed JSON IR，Archify 进行确定性校验并渲染为 HTML/SVG，可输出 PNG、WebM 和分享卡片，支持架构、工作流、时序、数据流与生命周期图，以及变更对比和源码追踪。",
+      "problem": "把系统描述、架构关系和变更内容整理成可校验、可交互、可分享的图，而不是手工维护静态图。",
+      "key_features": [
+        "支持架构、工作流、时序、数据流和生命周期图",
+        "Typed JSON IR 与确定性校验",
+        "导出 HTML、SVG、PNG、WebM 和分享卡片",
+        "支持架构变更 Before/Delta/After 对比",
+        "可追踪节点对应的源码证据"
+      ],
+      "use_cases": [
+        "把服务架构、API 调用和数据流制作成可交互图",
+        "在 PR 前对比架构快照并检查新增、删除和重路由",
+        "生成带源码证据的系统图用于设计评审和分享"
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-08T03:52:41Z"
+    },
+    {
+      "rank": 9,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "8,703",
+      "forks": "1,762",
+      "stars_today": "684 stars today",
+      "zh_description": "该项目主要用于：[ ](README.md) [ ](READMEKO.md)",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-07T20:41:45Z"
+    }
+  ]
+}
