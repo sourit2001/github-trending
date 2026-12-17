@@ -1,0 +1,225 @@
+{
+  "collected_at": "2026-12-17T22:02:51.896218+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "openai",
+      "name": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": "11,149",
+      "forks": "1,332",
+      "stars_today": "1,238 stars today",
+      "zh_description": "该项目主要用于：This repository contains a curated collection of Codex plugin examples.",
+      "problem": "",
+      "key_features": [
+        "支持使用 API Key 调用",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [],
+      "license": "",
+      "pushed_at": "2026-12-17T20:16:30Z"
+    },
+    {
+      "rank": 2,
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": "72,410",
+      "forks": "7,096",
+      "stars_today": "1,270 stars today",
+      "zh_description": "该项目主要用于：<a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"> </a><br>",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-17T03:37:48Z"
+    },
+    {
+      "rank": 3,
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": "5,900",
+      "forks": "639",
+      "stars_today": "242 stars today",
+      "zh_description": "该项目主要用于：A library of skills for the Gemini API, SDK and model interactions.",
+      "problem": "",
+      "key_features": [
+        "支持文字转语音配音",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T10:10:29Z"
+    },
+    {
+      "rank": 4,
+      "owner": "commaai",
+      "name": "openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": "65,255",
+      "forks": "11,573",
+      "stars_today": "264 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\" style=\"text-align: center;\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-17T21:29:24Z"
+    },
+    {
+      "rank": 5,
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": "40,786",
+      "forks": "1,079",
+      "stars_today": "366 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T14:50:08Z"
+    },
+    {
+      "rank": 6,
+      "owner": "Zaneris",
+      "name": "passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": "2,143",
+      "forks": "151",
+      "stars_today": "388 stars today",
+      "zh_description": "该项目主要用于：Debugger, profiler and Hot Reload, built in.",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-17T21:45:45Z"
+    },
+    {
+      "rank": 7,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "19,075",
+      "forks": "3,239",
+      "stars_today": "1,432 stars today",
+      "zh_description": "该项目主要用于：<a href=\"README.md\">",
+      "problem": "替代必须把数据交给第三方托管的服务，让应用和数据运行在自己的环境中。",
+      "key_features": [
+        "支持自行部署和掌控数据"
+      ],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T20:45:53Z"
+    }
+  ]
+}
