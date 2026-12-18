@@ -1,0 +1,236 @@
+{
+  "collected_at": "2026-12-18T21:57:27.720405+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "openai",
+      "name": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": "11,960",
+      "forks": "1,400",
+      "stars_today": "1,117 stars today",
+      "zh_description": "该项目主要用于：This repository contains a curated collection of Codex plugin examples.",
+      "problem": "",
+      "key_features": [
+        "支持使用 API Key 调用",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [],
+      "license": "",
+      "pushed_at": "2026-12-18T00:03:26Z"
+    },
+    {
+      "rank": 2,
+      "owner": "php",
+      "name": "php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "stars": "41,974",
+      "forks": "8,563",
+      "stars_today": "41 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\"> <a href=\"https://www.php.net\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "BSD-3-Clause",
+      "pushed_at": "2026-12-18T20:39:53Z"
+    },
+    {
+      "rank": 3,
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": "6,539",
+      "forks": "676",
+      "stars_today": "711 stars today",
+      "zh_description": "该项目主要用于：A library of skills for the Gemini API, SDK and model interactions.",
+      "problem": "",
+      "key_features": [
+        "支持文字转语音配音",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T16:38:38Z"
+    },
+    {
+      "rank": 4,
+      "owner": "commaai",
+      "name": "openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": "65,805",
+      "forks": "11,612",
+      "stars_today": "715 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\" style=\"text-align: center;\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-18T19:55:10Z"
+    },
+    {
+      "rank": 5,
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": "73,464",
+      "forks": "7,139",
+      "stars_today": "1,179 stars today",
+      "zh_description": "该项目主要用于：<a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"> </a><br>",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-18T06:33:30Z"
+    },
+    {
+      "rank": 6,
+      "owner": "unitycatalog",
+      "name": "unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "stars": "3,961",
+      "forks": "752",
+      "stars_today": "112 stars today",
+      "zh_description": "该项目主要用于：Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents.",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "apache-iceberg",
+        "apache-spark",
+        "catalog-managed-tables",
+        "delta-lake",
+        "iceberg-rest-catalog",
+        "unity-catalog"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T21:54:43Z"
+    },
+    {
+      "rank": 7,
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": "41,073",
+      "forks": "1,089",
+      "stars_today": "320 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T12:14:29Z"
+    },
+    {
+      "rank": 8,
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": "3,790",
+      "forks": "890",
+      "stars_today": "37 stars today",
+      "zh_description": "该项目主要用于：<h1 align=\"center\">NVIDIA PhysicsNeMo</h1>",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "cfd",
+        "deep-learning",
+        "machine-learning",
+        "nvidia-gpu",
+        "nvidia-warp",
+        "pde",
+        "physics",
+        "physics-ai",
+        "pytorch",
+        "scientific-machine-learning",
+        "sciml",
+        "structural-engineering",
+        "weather"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T21:51:50Z"
+    }
+  ]
+}
