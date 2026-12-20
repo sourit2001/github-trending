@@ -1,0 +1,189 @@
+{
+  "collected_at": "2026-12-20T21:34:50.677469+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "google",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": "4,061",
+      "forks": "379",
+      "stars_today": "1,241 stars today",
+      "zh_description": "该项目主要用于：<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1>",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-20T03:10:27Z"
+    },
+    {
+      "rank": 2,
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars": "23,291",
+      "forks": "2,062",
+      "stars_today": "91 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "ag-ui-protocol",
+        "agent-frontend",
+        "agent-ui",
+        "agentic-workflow",
+        "ai-agents"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-20T07:29:59Z"
+    },
+    {
+      "rank": 3,
+      "owner": "antirez",
+      "name": "ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars": "25,024",
+      "forks": "2,458",
+      "stars_today": "202 stars today",
+      "zh_description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [],
+      "license": "MIT",
+      "pushed_at": "2026-12-19T11:08:59Z"
+    },
+    {
+      "rank": 4,
+      "owner": "google-research",
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "stars": "30,824",
+      "forks": "3,072",
+      "stars_today": "357 stars today",
+      "zh_description": "该项目主要用于：<h3 align=\"center\"> <br> Recursive Agent Harnessing for an Open World </h3>",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-02T02:17:27Z"
+    },
+    {
+      "rank": 5,
+      "owner": "SnailSploit",
+      "name": "Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "language": "Python",
+      "stars": "12,898",
+      "forks": "1,838",
+      "stars_today": "191 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "claude-ai",
+        "claude-pt",
+        "claude-skills",
+        "redteam",
+        "redteam-tools",
+        "skills"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-11-17T14:13:12Z"
+    },
+    {
+      "rank": 6,
+      "owner": "immich-app",
+      "name": "immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": "122,897",
+      "forks": "7,976",
+      "stars_today": "684 stars today",
+      "zh_description": "该项目主要用于：<p align=\"center\"> <br/> <a href=\"https://opensource.org/license/agpl-v3\"> </a> <a href=\"https://discord.immich.app\">",
+      "problem": "替代必须把数据交给第三方托管的服务，让应用和数据运行在自己的环境中。",
+      "key_features": [
+        "支持使用 API Key 调用",
+        "支持自行部署和掌控数据",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-20T20:51:38Z"
+    },
+    {
+      "rank": 7,
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": "2,818",
+      "forks": "526",
+      "stars_today": "512 stars today",
+      "zh_description": "该项目主要用于：OpenHack is a local AI security scanner.",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-20T20:43:10Z"
+    }
+  ]
+}
