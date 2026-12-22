@@ -1,0 +1,252 @@
+{
+  "collected_at": "2026-12-22T00:32:31.111161+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "google",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": "6,613",
+      "forks": "586",
+      "stars_today": "1,839 stars today",
+      "zh_description": "该项目主要用于：<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1>",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T22:18:10Z"
+    },
+    {
+      "rank": 2,
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": "4,075",
+      "forks": "665",
+      "stars_today": "1,134 stars today",
+      "zh_description": "该项目主要用于：<p align=\"center\"> <a href=\"https://www.star-history.com/openhackai/openhack\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-21T13:11:00Z"
+    },
+    {
+      "rank": 3,
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": "41,688",
+      "forks": "6,699",
+      "stars_today": "311 stars today",
+      "zh_description": "该项目主要用于：<p align=\"center\"> <b>English</b> | <a href=\"READMEzh.md\">中文</a> | <a href=\"READMEja.md\">日本語</a> | <a href=\"READMEko.md\">한국어</a> | <a href=\"READMEar.md\">العربية</a> | <a href=\"READMEes.md\">Español</a> | <a href=\"READMEid",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-21T18:10:03Z"
+    },
+    {
+      "rank": 4,
+      "owner": "NVIDIA",
+      "name": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": "11,881",
+      "forks": "1,821",
+      "stars_today": "678 stars today",
+      "zh_description": "该项目主要用于：Generative AI Red-teaming & Assessment Kit",
+      "problem": "",
+      "key_features": [
+        "支持使用 API Key 调用",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T23:44:45Z"
+    },
+    {
+      "rank": 5,
+      "owner": "scenario-labs",
+      "name": "skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "stars": "5,673",
+      "forks": "542",
+      "stars_today": "115 stars today",
+      "zh_description": "该项目主要用于：<p align=\"center\"> <a href=\"https://scenario.com\" target=\"blank\" rel=\"noopener noreferrer\">",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理",
+        "支持使用 API Key 调用",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [
+        "3d-models",
+        "agent-skills",
+        "ai-agents",
+        "ai-art",
+        "blender",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "game-development",
+        "generative-ai",
+        "image-generation",
+        "maya",
+        "mcp",
+        "model-context-protocol",
+        "skills-sh",
+        "unity",
+        "unreal-engine",
+        "video-generation",
+        "zbrush"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-20T18:02:05Z"
+    },
+    {
+      "rank": 6,
+      "owner": "HuskerMinion",
+      "name": "techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "stars": "1,714",
+      "forks": "226",
+      "stars_today": "159 stars today",
+      "zh_description": "可自托管的应用项目，强调用户自己掌控数据、部署环境和服务运行方式。",
+      "problem": "",
+      "key_features": [
+        "支持自行部署和掌控数据"
+      ],
+      "use_cases": [],
+      "topics": [
+        "alexa-alternative",
+        "alpine-linux",
+        "checkers",
+        "cronos",
+        "echo-show",
+        "echo-show-5",
+        "esphome",
+        "firmware",
+        "home-assistant",
+        "linux",
+        "local-first",
+        "microwakeword",
+        "mt8163",
+        "ota-updates",
+        "privacy",
+        "voice-assistant",
+        "wake-word"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-22T00:11:41Z"
+    },
+    {
+      "rank": 7,
+      "owner": "deepseek-ai",
+      "name": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": "11,591",
+      "forks": "1,265",
+      "stars_today": "396 stars today",
+      "zh_description": "该项目主要用于：[ ](LICENSE) [ ](docs/3fspaper.pdf)",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-21T10:01:44Z"
+    },
+    {
+      "rank": 8,
+      "owner": "MengTo",
+      "name": "Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": "12,434",
+      "forks": "1,356",
+      "stars_today": "505 stars today",
+      "zh_description": "该项目主要用于：These are the skills I open sourced from my landing pages, games and films.",
+      "problem": "把编程代理放进本地终端和代码目录，避免只能在独立聊天页面中处理代码任务。",
+      "key_features": [
+        "在本地终端中运行编程代理"
+      ],
+      "use_cases": [
+        "在本地代码库中通过终端处理编程任务",
+        "把终端中的代码工作交给 AI 代理执行"
+      ],
+      "topics": [],
+      "license": "MIT",
+      "pushed_at": "2026-12-21T09:29:42Z"
+    }
+  ]
+}
