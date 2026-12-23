@@ -1,0 +1,248 @@
+{
+  "collected_at": "2026-12-23T22:54:34.296286+00:00",
+  "language": "",
+  "since": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": "11,085",
+      "forks": "916",
+      "stars_today": "2,976 stars today",
+      "zh_description": "AI 应用或智能体相关项目，用来构建对话、自动执行任务或接入大语言模型能力。",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T04:48:08Z"
+    },
+    {
+      "rank": 2,
+      "owner": "google",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": "8,945",
+      "forks": "800",
+      "stars_today": "1,059 stars today",
+      "zh_description": "该项目主要用于：<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1>",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T22:18:10Z"
+    },
+    {
+      "rank": 3,
+      "owner": "deepseek-ai",
+      "name": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": "12,531",
+      "forks": "1,314",
+      "stars_today": "494 stars today",
+      "zh_description": "该项目主要用于：[ ](LICENSE) [ ](docs/3fspaper.pdf)",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-23T07:09:17Z"
+    },
+    {
+      "rank": 4,
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": "8,511",
+      "forks": "849",
+      "stars_today": "851 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\">",
+      "problem": "",
+      "key_features": [
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [],
+      "topics": [],
+      "license": "MIT",
+      "pushed_at": "2026-12-23T04:26:08Z"
+    },
+    {
+      "rank": 5,
+      "owner": "google",
+      "name": "skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": "27,145",
+      "forks": "2,257",
+      "stars_today": "430 stars today",
+      "zh_description": "该项目主要用于：[ ](https://skills.sh/google/skills)",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "google",
+        "googlecloud",
+        "skills"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T16:03:45Z"
+    },
+    {
+      "rank": 6,
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": "43,117",
+      "forks": "6,796",
+      "stars_today": "744 stars today",
+      "zh_description": "该项目主要用于：<p align=\"center\"> <b>English</b> | <a href=\"READMEzh.md\">中文</a> | <a href=\"READMEja.md\">日本語</a> | <a href=\"READMEko.md\">한국어</a> | <a href=\"READMEar.md\">العربية</a> | <a href=\"READMEes.md\">Español</a> | <a href=\"READMEid",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "license": "MIT",
+      "pushed_at": "2026-12-23T16:32:58Z"
+    },
+    {
+      "rank": 7,
+      "owner": "NVIDIA",
+      "name": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": "12,906",
+      "forks": "1,900",
+      "stars_today": "508 stars today",
+      "zh_description": "该项目主要用于：Generative AI Red-teaming & Assessment Kit",
+      "problem": "",
+      "key_features": [
+        "支持使用 API Key 调用",
+        "提供 API 或 SDK 接入能力"
+      ],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T20:49:28Z"
+    },
+    {
+      "rank": 8,
+      "owner": "google-research",
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "stars": "33,030",
+      "forks": "3,238",
+      "stars_today": "839 stars today",
+      "zh_description": "该项目主要用于：<h3 align=\"center\"> <br> Recursive Agent Harnessing for an Open World </h3>",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-02T02:17:27Z"
+    },
+    {
+      "rank": 9,
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": "60,331",
+      "forks": "4,676",
+      "stars_today": "419 stars today",
+      "zh_description": "该项目主要用于：<div align=\"center\"> <a href=\"https://open-codereview.ai\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [],
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T12:09:16Z"
+    },
+    {
+      "rank": 10,
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": "5,738",
+      "forks": "851",
+      "stars_today": "821 stars today",
+      "zh_description": "该项目主要用于：<p align=\"center\"> <a href=\"https://www.star-history.com/openhackai/openhack\">",
+      "problem": "",
+      "key_features": [],
+      "use_cases": [
+        "扫描应用中的已知漏洞和配置风险",
+        "在上线前执行自动化安全检查"
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-23T20:02:13Z"
+    }
+  ]
+}
